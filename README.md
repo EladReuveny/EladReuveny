@@ -67,7 +67,7 @@ I work comfortably across the entire stack - from system design, via database de
     <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS"><img src="https://static.cdnlogo.com/logos/t/58/tailwind-css.svg" width="50" height="50" alt="Tailwind"/></a>
   <a href="https://tanstack.com/query/latest" target="_blank" title="TanStack Query"><img src="https://raw.githubusercontent.com/bestofjs/bestofjs/master/apps/web/public/logos/react-query.svg" width="50" height="50" alt="TanStack Query"/></a>
   <a href="https://zustand-demo.pmnd.rs/" target="_blank" title="Zustand">
-    <img src="https://logo.svgcdn.com/devicon/zustand-original.png" width="50" height="50" alt="Zustand"/>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zustand/zustand-original.svg" width="50" height="50" alt="Zustand"/>
   </a>
   <a href="https://jotai.org/" target="_blank" title="Jotai">
     <img src="https://cdn.candycode.com/jotai/jotai-mascot.png" width="50" height="50" alt="Jotai"/>
@@ -84,8 +84,8 @@ I work comfortably across the entire stack - from system design, via database de
   <a href="https://nestjs.com/" target="_blank" title="NestJS">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="50" height="50" alt="NestJS" />
   </a>
-  <a href="https://spring.io/projects/spring-boot" target="_blank" title="Spring Boot"><img src="https://spring.io/img/projects/spring-boot.svg" width="50" height="50" alt="Spring Boot"/></a>
   <a href="https://expressjs.com/" target="_blank" title="Express.js"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="50" height="50" alt="Express"/></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank" title="Spring Boot"><img src="https://spring.io/img/projects/spring-boot.svg" width="50" height="50" alt="Spring Boot"/></a>
   <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/></a>
 </p>
 
