@@ -113,7 +113,7 @@ I work comfortably across the entire stack - from system design, via database de
 ### ☁ DevOps & Cloud
 <p align="left">
   <a href="https://www.docker.com/" target="_blank" title="Docker"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" width="50" height="50" alt="Docker"/></a>
-  <a href="https://aws.amazon.com/" target="_blank" title="Amazon Web Services (AWS)"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="50" alt="AWS"/></a>
+  <a href="https://aws.amazon.com/" target="_blank" title="Amazon Web Services (AWS)"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="50" height="50" alt="AWS"/></a>
   <a href="https://www.netlify.com/" target="_blank" title="Netlify"><img src="https://www.vectorlogo.zone/logos/netlify/netlify-icon.svg" width="50" height="50" alt="Netlify"/></a>
   <a href="https://render.com/" target="_blank" title="Render"><img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="40" alt="Render"/></a>
   <a href="https://neon.tech/" target="_blank" title="Neon"><img src="https://neon.com/brand/neon-logomark-dark-color.svg?updated=2026-01-21&dpl=dpl_FCcLm8Lf8CLdXLeDhCFs1uXXgHUJ" width="50" height="50" alt="Neon"/></a>
