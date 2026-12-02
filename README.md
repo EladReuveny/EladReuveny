@@ -50,31 +50,60 @@ I work comfortably across the entire stack - from system design, via database de
 
 ### 💻 Programming Languages
 <p align="left">
-  <a href="https://www.typescriptlang.org/" target="_blank" title="TypeScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50" height="50" alt="TypeScript"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/></a>
-  <a href="https://www.java.com" target="_blank" title="Java"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java"/></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" title="C#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" height="50" alt="C#"/></a>
-  <a href="https://www.c-language.org/" target="_blank" title="C"><img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" width="50" height="50" alt="C"/></a>
-  <a href="https://isocpp.org" target="_blank" title="C++"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/></a>
-  <a href="https://www.python.org" target="_blank" title="Python"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" title="TypeScript">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/typescript.svg" width="50" height="50" alt="TypeScript"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/javascript.svg" width="50" height="50" alt="JavaScript"/>
+  </a>
+  <a href="https://www.java.com" target="_blank" title="Java">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java"/>
+  </a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" title="C#">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="50" height="50" alt="C#"/>
+  </a>
+  <a href="https://www.python.org" target="_blank" title="Python">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python"/>
+  </a>
+  <a href="https://www.c-language.org/" target="_blank" title="C">
+    <img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" width="50" height="50" alt="C"/>
+  </a>
+  <a href="https://isocpp.org" target="_blank" title="C++">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
+  </a>
 </p>
 
 ---
 
 ### ⚛️ Frontend
 <p align="left">
-  <a href="https://reactjs.org/" target="_blank" title="React"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="50" height="50" alt="React"/></a>
-    <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS"><img src="https://static.cdnlogo.com/logos/t/58/tailwind-css.svg" width="50" height="50" alt="Tailwind"/></a>
-  <a href="https://tanstack.com/query/latest" target="_blank" title="TanStack Query"><img src="https://raw.githubusercontent.com/bestofjs/bestofjs/master/apps/web/public/logos/react-query.svg" width="50" height="50" alt="TanStack Query"/></a>
+  <a href="https://reactjs.org/" target="_blank" title="React">
+    <img src="https://cdn.simpleicons.org/react/61DAFB" width="50" height="50" alt="React"/>
+  </a>
+  <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/tailwind.svg" width="50" height="50" alt="Tailwind CSS"/>
+  </a>
+  <a href="https://tanstack.com/" target="_blank" title="TanStack">
+    <img src="https://tanstack.com/images/logos/logo-color-600.png" width="50" height="50" alt="TanStack"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank" title="Next.js">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nextjs.svg" width="50" height="50" alt="Next.js"/>
+  </a>
   <a href="https://zustand-demo.pmnd.rs/" target="_blank" title="Zustand">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zustand/zustand-original.svg" width="50" height="50" alt="Zustand"/>
   </a>
   <a href="https://jotai.org/" target="_blank" title="Jotai">
     <img src="https://cdn.candycode.com/jotai/jotai-mascot.png" width="50" height="50" alt="Jotai"/>
   </a>
-  <a href="https://www.w3.org/html/" target="_blank" title="HTML5"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="50" height="50" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="50" height="50" alt="CSS3"/></a>
-    <a href="https://vitejs.dev/" target="_blank" title="Vite"><img src="https://vitejs.dev/logo.svg" width="50" height="50" alt="Vite"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" title="HTML5">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="50" height="50" alt="HTML5"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="50" height="50" alt="CSS3"/>
+  </a>
+  <a href="https://vitejs.dev/" target="_blank" title="Vite">
+    <img src="https://vitejs.dev/logo.svg" width="50" height="50" alt="Vite"/>
+  </a>
 </p>
 
 ---
@@ -82,54 +111,99 @@ I work comfortably across the entire stack - from system design, via database de
 ### ⚙️ Backend
 <p align="left">
   <a href="https://nestjs.com/" target="_blank" title="NestJS">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="50" height="50" alt="NestJS" />
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="50" height="50" alt="NestJS"/>
   </a>
-  <a href="https://expressjs.com/" target="_blank" title="Express.js"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="50" height="50" alt="Express"/></a>
-  <a href="https://spring.io/projects/spring-boot" target="_blank" title="Spring Boot"><img src="https://spring.io/img/projects/spring-boot.svg" width="50" height="50" alt="Spring Boot"/></a>
-  <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/></a>
+  <a href="https://expressjs.com/" target="_blank" title="Express.js">
+    <img src="https://cdn.simpleicons.org/express/FFFFFF" width="50" height="50" alt="Express.js"/>
+  </a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank" title="Spring Boot">
+    <img src="https://spring.io/img/projects/spring-boot.svg" width="50" height="50" alt="Spring Boot"/>
+  </a>
+  <a href="https://nodejs.org/" target="_blank" title="Node.js">
+    <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="50" height="50" alt="Node.js"/>
+  </a>
+  <a href="https://www.rabbitmq.com/" target="_blank" title="RabbitMQ">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/rabbitmq.svg" width="50" height="50" alt="RabbitMQ"/>
+  </a>
 </p>
 
 ---
 
 ### 🗄 Databases
 <p align="left">
-  <a href="https://www.postgresql.org" target="_blank" title="PostgreSQL"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="50" height="50" alt="PostgreSQL"/></a>
-  <a href="https://www.mysql.com/" target="_blank" title="MySQL"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" alt="MySQL"/></a>
-  <a href="https://redis.io/" target="_blank" title="Redis"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="50" height="50" alt="Redis"/></a>
+  <a href="https://www.postgresql.org" target="_blank" title="PostgreSQL">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/postgres.svg" width="50" height="50" alt="PostgreSQL"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" title="MySQL">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/mysql.svg" width="50" height="50" alt="MySQL"/>
+  </a>
+  <a href="https://redis.io/" target="_blank" title="Redis">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/redis.svg" width="50" height="50" alt="Redis"/>
+  </a>
 </p>
 
 ---
 
 ### 🔒 API & Security
 <p align="left">
-  <a href="https://swagger.io" target="_blank" title="Swagger / OpenAPI"><img src="https://svgstack.com/media/img/swagger-logo-xTUe014050.webp" width="50" height="50" alt="Swagger"/></a>
-  <a href="https://postman.com" target="_blank" title="Postman"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="50" height="50" alt="Postman"/></a>
-  <a href="https://jwt.io/" target="_blank" title="JSON Web Token (JWT)"><img src="https://cdn.worldvectorlogo.com/logos/jwt-3.svg" width="50" height="50" alt="JWT"/></a>
-  <a href="https://socket.io/" target="_blank" title="Socket.IO"><img src="https://cdn.worldvectorlogo.com/logos/socket-io.svg" width="50" height="50" alt="Socket.IO"/></a>
+  <a href="https://swagger.io" target="_blank" title="Swagger">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/swagger.svg" width="50" height="50" alt="Swagger"/>
+  </a>
+  <a href="https://postman.com" target="_blank" title="Postman">
+    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="50" height="50" alt="Postman"/>
+  </a>
+  <a href="https://jwt.io/" target="_blank" title="JWT">
+    <img src="https://cdn.worldvectorlogo.com/logos/jwt-3.svg" width="50" height="50" alt="JWT"/>
+  </a>
+  <a href="https://socket.io" target="_blank" title="Socket.io">
+    <img src="https://cdn.worldvectorlogo.com/logos/socket-io.svg" width="50" height="50" alt="Socket.io"/>
+  </a>
 </p>
 
 ---
 
 ### ☁ DevOps & Cloud
 <p align="left">
-  <a href="https://www.docker.com/" target="_blank" title="Docker"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" width="50" height="50" alt="Docker"/></a>
-  <a href="https://aws.amazon.com/" target="_blank" title="Amazon Web Services (AWS)"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="50" height="50" alt="AWS"/></a>
-  <a href="https://www.netlify.com/" target="_blank" title="Netlify"><img src="https://www.vectorlogo.zone/logos/netlify/netlify-icon.svg" width="50" height="50" alt="Netlify"/></a>
-  <a href="https://render.com/" target="_blank" title="Render"><img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="40" alt="Render"/></a>
-  <a href="https://neon.tech/" target="_blank" title="Neon"><img src="https://neon.com/brand/neon-logomark-dark-color.svg?updated=2026-01-21&dpl=dpl_FCcLm8Lf8CLdXLeDhCFs1uXXgHUJ" width="50" height="50" alt="Neon"/></a>
+  <a href="https://www.docker.com/" target="_blank" title="Docker">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/docker.svg" width="50" height="50" alt="Docker"/>
+  </a>
+  <a href="https://github.com/features/actions" target="_blank" title="GitHub Actions">
+    <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="50" height="50" alt="GitHub Actions"/>
+  </a>
+  <a href="https://aws.amazon.com/" target="_blank" title="AWS">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/aws-light.svg" width="50" height="50" alt="AWS"/>
+  </a>
+  <a href="https://www.netlify.com/" target="_blank" title="Netlify">
+    <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/netlify.svg" width="50" height="50" alt="Netlify"/>
+  </a>
+  <a href="https://render.com/" target="_blank" title="Render">
+    <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="40" alt="Render"/>
+  </a>
+  <a href="https://neon.tech/" target="_blank" title="Neon">
+    <img src="https://neon.com/brand/neon-logomark-dark-color.svg?updated=2026-01-21&dpl=dpl_FCcLm8Lf8CLdXLeDhCFs1uXXgHUJ" width="50" height="50" alt="Neon"/>
+  </a>
 </p>
 
 ---
 
 ### 🧰 Tools
 <p align="left">
-  <a href="https://git-scm.com/" target="_blank" title="Git"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="50" height="50" alt="Git"/></a>
-  <a href="https://github.com/" target="_blank" title="GitHub"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="50" height="50" alt="GitHub"/></a>
-  <a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot"><img src="https://github.githubassets.com/images/modules/site/copilot/copilot.png" width="50" height="50" alt="GitHub Copilot"/></a>
-  <a href="https://windsurf.ai/" target="_blank" title="Windsurf"><img src="https://windsurf.ai/favicon.ico" width="50" height="50" alt="Windsurf"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" title="Visual Studio Code"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" width="50" height="50" alt="VS Code"/></a>
+  <a href="https://git-scm.com/" target="_blank" title="Git">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="50" height="50" alt="Git"/>
+  </a>
+  <a href="https://github.com/" target="_blank" title="GitHub">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="50" height="50" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot">
+    <img src="https://github.githubassets.com/images/modules/site/copilot/copilot.png" width="50" height="50" alt="GitHub Copilot"/>
+  </a>
+  <a href="https://www.anthropic.com/" target="_blank" title="Claude">
+    <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/claude.svg" width="50" height="50" alt="Claude"/>
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" title="VS Code">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" width="50" height="50" alt="VS Code"/>
+  </a>
 </p>
-
 
 ---
 
